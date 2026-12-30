@@ -670,6 +670,6 @@ should not be used to make real admission or fee decisions.
 
 AI / Python Developer
 
--   GitHub: \[Add your GitHub profile\]
--   Portfolio: \[Add your portfolio URL\]
--   Email: \[Add your professional email\]
+-   GitHub: https://github.com/ShahzaibHanief/
+-   Portfolio: https://www.linkedin.com/in/shahzaib-hanief-901027333/
+-   Email: shahzaibhanif313@gmail.com
