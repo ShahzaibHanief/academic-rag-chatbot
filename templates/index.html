@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bright Future Academy | AI Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <script src="/static/script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">BF</div>
+
+                <div>
+                    <h2>Bright Future</h2>
+                    <p>Academy Assistant</p>
+                </div>
+            </div>
+
+            <div class="sidebar-content">
+
+                <p class="sidebar-label">YOUR ASSISTANT</p>
+
+                <div class="sidebar-item active">
+                    <span>✦</span>
+                    Academic Chat
+                </div>
+
+                <div class="sidebar-info">
+                    <span class="info-icon">ⓘ</span>
+
+                    <div>
+                        <h4>Need Help?</h4>
+                        <p>Ask questions about admissions, fees, courses and academy policies.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="online-dot"></div>
+                AI Assistant Online
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat Area -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h3>Academic Assistant</h3>
+                    <p>Ask anything about Bright Future Academy</p>
+                </div>
+
+                <div class="status">
+                    <span class="online-dot"></span>
+                    Online
+                </div>
+
+            </header>
+
+
+            <!-- Chat Messages -->
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome-screen" id="welcomeScreen">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>How can I help you today?</h1>
+
+                    <p>
+                        Ask me about admissions, fees, class timings,
+                        courses or academy policies.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion"
+                                data-question="Class 9 ki monthly fees kitni hai?">
+                            <span>💰</span>
+                            <div>
+                                <strong>Fee Information</strong>
+                                <small>Ask about monthly fees</small>
+                            </div>
+                        </button>
+
+                        <button class="suggestion"
+                                data-question="Admission ke liye kya documents chahiye?">
+                            <span>📚</span>
+                            <div>
+                                <strong>Admission</strong>
+                                <small>Required documents</small>
+                            </div>
+                        </button>
+
+                        <button class="suggestion"
+                                data-question="Classes ka time kya hai?">
+                            <span>🕒</span>
+                            <div>
+                                <strong>Class Timings</strong>
+                                <small>Check academy schedule</small>
+                            </div>
+                        </button>
+
+                        <button class="suggestion"
+                                data-question="Kaun se subjects parhaye jate hain?">
+                            <span>🎓</span>
+                            <div>
+                                <strong>Courses</strong>
+                                <small>Explore available subjects</small>
+                            </div>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div id="messages" class="messages"></div>
+
+            </section>
+
+
+            <!-- Message Input -->
+            <footer class="input-section">
+
+                <form id="chatForm" class="input-form">
+
+                    <textarea
+                        id="questionInput"
+                        placeholder="Ask your question..."
+                        rows="1"
+                        maxlength="1000"
+                        required
+                    ></textarea>
+
+                    <button type="submit" id="sendButton">
+                        <span>➤</span>
+                    </button>
+
+                </form>
+
+                <p class="input-note">
+                    AI can make mistakes. Please verify important information.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
